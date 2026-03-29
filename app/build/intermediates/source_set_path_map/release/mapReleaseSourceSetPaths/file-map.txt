@@ -1,0 +1,36 @@
+com.glyphvisualizer.app-jetified-profileinstaller-1.3.0-0 /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/res
+com.glyphvisualizer.app-jetified-savedstate-1.2.1-1 /Users/skdan/.gradle/caches/9.0.0/transforms/127cbec4cfd12493e79ab84707188144/transformed/jetified-savedstate-1.2.1/res
+com.glyphvisualizer.app-jetified-annotation-experimental-1.3.0-2 /Users/skdan/.gradle/caches/9.0.0/transforms/1a2594279526dda92d2d50252588c3ee/transformed/jetified-annotation-experimental-1.3.0/res
+com.glyphvisualizer.app-core-runtime-2.2.0-3 /Users/skdan/.gradle/caches/9.0.0/transforms/26495796b832c0cbb1f5951165e3d254/transformed/core-runtime-2.2.0/res
+com.glyphvisualizer.app-jetified-appcompat-resources-1.6.1-4 /Users/skdan/.gradle/caches/9.0.0/transforms/26c4b1452698c2d11a7005fa919b4a6c/transformed/jetified-appcompat-resources-1.6.1/res
+com.glyphvisualizer.app-fragment-1.3.6-5 /Users/skdan/.gradle/caches/9.0.0/transforms/2d83ca73045bccc5dcef6b31014a7c52/transformed/fragment-1.3.6/res
+com.glyphvisualizer.app-drawerlayout-1.1.1-6 /Users/skdan/.gradle/caches/9.0.0/transforms/36e6ca22aae492bcf39603d83eeb3b2b/transformed/drawerlayout-1.1.1/res
+com.glyphvisualizer.app-constraintlayout-2.1.4-7 /Users/skdan/.gradle/caches/9.0.0/transforms/3cd9f4c4af3cd5820d459550293d741f/transformed/constraintlayout-2.1.4/res
+com.glyphvisualizer.app-lifecycle-livedata-core-2.7.0-8 /Users/skdan/.gradle/caches/9.0.0/transforms/574d6e09a54c7c551dc39a9b14eeebed/transformed/lifecycle-livedata-core-2.7.0/res
+com.glyphvisualizer.app-cardview-1.0.0-9 /Users/skdan/.gradle/caches/9.0.0/transforms/5bbbdb34d4db1725129cef8f8c71c7c7/transformed/cardview-1.0.0/res
+com.glyphvisualizer.app-jetified-core-ktx-1.9.0-10 /Users/skdan/.gradle/caches/9.0.0/transforms/653ebe4e146984831dad15e14774c55e/transformed/jetified-core-ktx-1.9.0/res
+com.glyphvisualizer.app-material-1.11.0-11 /Users/skdan/.gradle/caches/9.0.0/transforms/6e5921e033dfa5f072757b3f77d5df81/transformed/material-1.11.0/res
+com.glyphvisualizer.app-appcompat-1.6.1-12 /Users/skdan/.gradle/caches/9.0.0/transforms/7990f5769f143a813b4d64bc63c5e16a/transformed/appcompat-1.6.1/res
+com.glyphvisualizer.app-lifecycle-livedata-2.7.0-13 /Users/skdan/.gradle/caches/9.0.0/transforms/83558b0522b9952fcd75df1bab447e11/transformed/lifecycle-livedata-2.7.0/res
+com.glyphvisualizer.app-jetified-emoji2-1.2.0-14 /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/res
+com.glyphvisualizer.app-jetified-lifecycle-livedata-core-ktx-2.7.0-15 /Users/skdan/.gradle/caches/9.0.0/transforms/8596d805740f75d8309000b84c591fdd/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.glyphvisualizer.app-transition-1.2.0-16 /Users/skdan/.gradle/caches/9.0.0/transforms/956fa2cb15b5857749f1f9154d321cf5/transformed/transition-1.2.0/res
+com.glyphvisualizer.app-core-1.9.0-17 /Users/skdan/.gradle/caches/9.0.0/transforms/9b615a666f43acfea9de917e4981dbc6/transformed/core-1.9.0/res
+com.glyphvisualizer.app-jetified-lifecycle-service-2.7.0-18 /Users/skdan/.gradle/caches/9.0.0/transforms/a555cff469b669d242b5f441aec88311/transformed/jetified-lifecycle-service-2.7.0/res
+com.glyphvisualizer.app-jetified-startup-runtime-1.1.1-19 /Users/skdan/.gradle/caches/9.0.0/transforms/a7e2d72ba8abcf6888d8f00bc8eda396/transformed/jetified-startup-runtime-1.1.1/res
+com.glyphvisualizer.app-jetified-emoji2-views-helper-1.2.0-20 /Users/skdan/.gradle/caches/9.0.0/transforms/afef8b4fe3068fc67b6560a3b8d1f1de/transformed/jetified-emoji2-views-helper-1.2.0/res
+com.glyphvisualizer.app-jetified-lifecycle-process-2.7.0-21 /Users/skdan/.gradle/caches/9.0.0/transforms/bb58476edbd3fb6f0cdaacb86e157687/transformed/jetified-lifecycle-process-2.7.0/res
+com.glyphvisualizer.app-lifecycle-runtime-2.7.0-22 /Users/skdan/.gradle/caches/9.0.0/transforms/bbd6135955c86eecee2e94c861d002bd/transformed/lifecycle-runtime-2.7.0/res
+com.glyphvisualizer.app-recyclerview-1.1.0-23 /Users/skdan/.gradle/caches/9.0.0/transforms/bbe3b96a3e6a7016a0cd73e9f3e358cb/transformed/recyclerview-1.1.0/res
+com.glyphvisualizer.app-lifecycle-viewmodel-2.7.0-24 /Users/skdan/.gradle/caches/9.0.0/transforms/c20f0a46048e5b81780132dec44af62b/transformed/lifecycle-viewmodel-2.7.0/res
+com.glyphvisualizer.app-jetified-activity-1.8.0-25 /Users/skdan/.gradle/caches/9.0.0/transforms/c4ccc085eddc0a334572244536149fdf/transformed/jetified-activity-1.8.0/res
+com.glyphvisualizer.app-coordinatorlayout-1.1.0-26 /Users/skdan/.gradle/caches/9.0.0/transforms/c92613e03b204d59d47ff2afdd8d44c7/transformed/coordinatorlayout-1.1.0/res
+com.glyphvisualizer.app-jetified-viewpager2-1.0.0-27 /Users/skdan/.gradle/caches/9.0.0/transforms/db088cea087ca83ecaae4fb7ed2cd122/transformed/jetified-viewpager2-1.0.0/res
+com.glyphvisualizer.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-28 /Users/skdan/.gradle/caches/9.0.0/transforms/f8f9cb34608d9171d32e425920baef54/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.glyphvisualizer.app-pngs-29 /Users/skdan/Desktop/GlyphVisualizer v9/app/build/generated/res/pngs/release
+com.glyphvisualizer.app-resValues-30 /Users/skdan/Desktop/GlyphVisualizer v9/app/build/generated/res/resValues/release
+com.glyphvisualizer.app-packageReleaseResources-31 /Users/skdan/Desktop/GlyphVisualizer v9/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.glyphvisualizer.app-packageReleaseResources-32 /Users/skdan/Desktop/GlyphVisualizer v9/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.glyphvisualizer.app-release-33 /Users/skdan/Desktop/GlyphVisualizer v9/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.glyphvisualizer.app-main-34 /Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/res
+com.glyphvisualizer.app-release-35 /Users/skdan/Desktop/GlyphVisualizer v9/app/src/release/res

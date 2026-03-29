@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.glyphvisualizer.app-debug-33:/drawable_dot_active.xml.flat",
+        "source": "com.glyphvisualizer.app-main-35:/drawable/dot_active.xml"
+    },
+    {
+        "merged": "com.glyphvisualizer.app-debug-33:/drawable_ic_glyph_ring.xml.flat",
+        "source": "com.glyphvisualizer.app-main-35:/drawable/ic_glyph_ring.xml"
+    },
+    {
+        "merged": "com.glyphvisualizer.app-debug-33:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.glyphvisualizer.app-main-35:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.glyphvisualizer.app-debug-33:/drawable_dot_inactive.xml.flat",
+        "source": "com.glyphvisualizer.app-main-35:/drawable/dot_inactive.xml"
+    },
+    {
+        "merged": "com.glyphvisualizer.app-debug-33:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.glyphvisualizer.app-main-35:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.glyphvisualizer.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.glyphvisualizer.app-main-35:/layout/activity_main.xml"
+    }
+]

@@ -1,0 +1,164 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.glyphvisualizer"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="34"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Glyph SDK permission -->
+12    <uses-permission android:name="com.nothing.ketchum.permission.ENABLE" />
+12-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:5:5-77
+12-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:5:22-74
+13
+14    <!-- MediaProjection requires FOREGROUND_SERVICE -->
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:8:5-77
+15-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+16-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:9:5-94
+16-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:9:22-91
+17
+18    <!-- Post notifications (Android 13+) for foreground service notification -->
+19    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+19-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:12:5-77
+19-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:12:22-74
+20
+21    <permission
+21-->[androidx.core:core:1.9.0] /Users/skdan/.gradle/caches/9.0.0/transforms/9b615a666f43acfea9de917e4981dbc6/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+22        android:name="com.glyphvisualizer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.9.0] /Users/skdan/.gradle/caches/9.0.0/transforms/9b615a666f43acfea9de917e4981dbc6/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.9.0] /Users/skdan/.gradle/caches/9.0.0/transforms/9b615a666f43acfea9de917e4981dbc6/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.glyphvisualizer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.9.0] /Users/skdan/.gradle/caches/9.0.0/transforms/9b615a666f43acfea9de917e4981dbc6/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.9.0] /Users/skdan/.gradle/caches/9.0.0/transforms/9b615a666f43acfea9de917e4981dbc6/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:14:5-43:19
+28        android:allowBackup="true"
+28-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:15:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.9.0] /Users/skdan/.gradle/caches/9.0.0/transforms/9b615a666f43acfea9de917e4981dbc6/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:icon="@mipmap/ic_launcher"
+32-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:16:9-43
+33        android:label="@string/app_name"
+33-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:17:9-41
+34        android:roundIcon="@mipmap/ic_launcher_round"
+34-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:18:9-54
+35        android:supportsRtl="true"
+35-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:19:9-35
+36        android:theme="@style/Theme.GlyphVisualizer" >
+36-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:20:9-53
+37
+38        <!-- Glyph SDK API key — replace with your real key, or keep "test" for debug -->
+39        <meta-data
+39-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:23:9-25:36
+40            android:name="NothingKey"
+40-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:24:13-38
+41            android:value="test" />
+41-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:25:13-33
+42
+43        <activity
+43-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:27:9-35:20
+44            android:name="com.glyphvisualizer.MainActivity"
+44-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:28:13-41
+45            android:exported="true"
+45-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:29:13-36
+46            android:screenOrientation="portrait" >
+46-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:30:13-49
+47            <intent-filter>
+47-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:31:13-34:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:32:17-69
+48-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:32:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:33:17-77
+50-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:33:27-74
+51            </intent-filter>
+52        </activity>
+53
+54        <!-- Foreground service for audio capture -->
+55        <service
+55-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:38:9-41:63
+56            android:name="com.glyphvisualizer.AudioCaptureService"
+56-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:39:13-48
+57            android:exported="false"
+57-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:40:13-37
+58            android:foregroundServiceType="mediaProjection" />
+58-->/Users/skdan/Desktop/GlyphVisualizer v9/app/src/main/AndroidManifest.xml:41:13-60
+59
+60        <provider
+60-->[androidx.emoji2:emoji2:1.2.0] /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+61            android:name="androidx.startup.InitializationProvider"
+61-->[androidx.emoji2:emoji2:1.2.0] /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+62            android:authorities="com.glyphvisualizer.androidx-startup"
+62-->[androidx.emoji2:emoji2:1.2.0] /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+63            android:exported="false" >
+63-->[androidx.emoji2:emoji2:1.2.0] /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+64            <meta-data
+64-->[androidx.emoji2:emoji2:1.2.0] /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+65-->[androidx.emoji2:emoji2:1.2.0] /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+66                android:value="androidx.startup" />
+66-->[androidx.emoji2:emoji2:1.2.0] /Users/skdan/.gradle/caches/9.0.0/transforms/8485e6f4eb288b5128ef6d0bf45fee1c/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+67            <meta-data
+67-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/skdan/.gradle/caches/9.0.0/transforms/bb58476edbd3fb6f0cdaacb86e157687/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+68-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/skdan/.gradle/caches/9.0.0/transforms/bb58476edbd3fb6f0cdaacb86e157687/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+69                android:value="androidx.startup" />
+69-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/skdan/.gradle/caches/9.0.0/transforms/bb58476edbd3fb6f0cdaacb86e157687/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+70            <meta-data
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+72                android:value="androidx.startup" />
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+73        </provider>
+74
+75        <receiver
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+76            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+77            android:directBootAware="false"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+78            android:enabled="true"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+79            android:exported="true"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+80            android:permission="android.permission.DUMP" >
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+82                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+85                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+88                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+89            </intent-filter>
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+91                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/skdan/.gradle/caches/9.0.0/transforms/069dc96e9c58bf2c5221c5facef14d6a/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+92            </intent-filter>
+93        </receiver>
+94    </application>
+95
+96</manifest>

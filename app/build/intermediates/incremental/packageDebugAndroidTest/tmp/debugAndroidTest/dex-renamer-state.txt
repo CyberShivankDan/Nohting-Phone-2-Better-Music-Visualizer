@@ -1,0 +1,4 @@
+#Thu Mar 26 16:36:33 IST 2026
+base.0=/Users/skdan/Desktop/GlyphVisualizer v9/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

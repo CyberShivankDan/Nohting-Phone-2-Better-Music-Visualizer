@@ -1,0 +1,4 @@
+#Thu Mar 26 16:48:55 IST 2026
+base.0=/Users/skdan/Desktop/GlyphVisualizer v9/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

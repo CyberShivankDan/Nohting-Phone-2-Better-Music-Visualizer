@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color accent_white
+color bg_dark
+color dot_active_color
+color dot_inactive_color
+color text_muted
+color text_secondary
+drawable dot_active
+drawable dot_inactive
+drawable ic_glyph_ring
+id btnToggle
+id ivGlyphIcon
+id statusDot
+id statusRow
+id tvAppTitle
+id tvHint
+id tvStatus
+id tvSubtitle
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.GlyphVisualizer
